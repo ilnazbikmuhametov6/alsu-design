@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Исламова Алсу Design — Дизайн интерьера</title>
+    <!-- Подключаем наш файл со стилями (оформлением) -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. ШАПКА САЙТА -->
+    <header class="header">
+        <div class="container header-inner">
+            <a href="#" class="logo">Исламова Алсу Design</a>
+            <nav class="nav">
+                <a href="#about">Обо мне</a>
+                <a href="#services">Услуги</a>
+                <a href="#contacts">Контакты</a>
+                <a href="#process">Этапы работы</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- 2. ПЕРВЫЙ ЭКРАН + ОБО МНЕ -->
+        <section id="about" class="hero">
+            <div class="container hero-inner">
+                <div class="hero-content">
+                    <h1>Дизайн интерьера, в котором удобно жить и работать</h1>
+                    <p class="hero-text">
+                        Меня зовут Алсу Исламова, я дизайнер интерьера с опытом более 5 лет. 
+                        Проектирую функциональные и эстетичные пространства для любых помещений — 
+                        от квартир и загородных домов до коммерческих объектов. Помогаю пройти путь 
+                        от первой идеи до понятного плана ремонта без хаоса и лишних переделок.
+                    </p>
+
+                    <div class="facts">
+                        <div class="fact-item">
+                            <strong>5+ лет</strong>
+                            <span>в дизайне интерьеров</span>
+                        </div>
+                        <div class="fact-item">
+                            <strong>Любые помещения</strong>
+                            <span>жилые и коммерческие объекты</span>
+                        </div>
+                        <div class="fact-item">
+                            <strong>Вся Россия</strong>
+                            <span>онлайн, базируюсь в Казани</span>
+                        </div>
+                    </div>
+
+                    <a href="#contacts" class="btn">Обсудить проект</a>
+                </div>
+
+                <div class="hero-image">
+                    <!-- Сюда позже положим ваше фото в папку images -->
+                    <img src="images/photo.jpg" alt="Алсу Исламова — дизайнер интерьера">
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. УСЛУГИ (БЕЗ ЦЕН) -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2>Услуги</h2>
+                <!-- Этот блок пока пустой! На Шаге 4 JavaScript сам наполнит его карточками из файла services.js -->
+                <div id="services-list" class="services-grid"></div>
+            </div>
+        </section>
+
+        <!-- 4. КОНТАКТЫ И ФОРМА ЗАЯВКИ -->
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <h2>Обсудим ваш проект?</h2>
+                <p class="section-subtitle">
+                    Напишите мне в удобный мессенджер или оставьте заявку ниже — я свяжусь с вами, 
+                    чтобы обсудить задачу и формат работы.
+                </p>
+
+                <div class="messengers">
+                    <a href="https://t.me/islmvls" target="_blank" class="btn-outline">Telegram</a>
+                    <a href="https://instagram.com/islmvalsu" target="_blank" class="btn-outline">Instagram</a>
+                    <a href="https://web.max.ru/55415064" target="_blank" class="btn-outline">Max</a>
+                </div>
+
+                <form id="contact-form" class="contact-form">
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                    <input type="text" name="contact" placeholder="Телефон или контакт в мессенджере" required>
+                    <textarea name="message" rows="4" placeholder="Тип помещения и коротко о задаче" required></textarea>
+                    <button type="submit" class="btn">Отправить заявку</button>
+                    
+                    <p id="form-status"></p>
+                </form>
+            </div>
+        </section>
+
+        <!-- 5. КАК ПРОХОДИТ РАБОТА -->
+        <section id="process" class="process">
+            <div class="container">
+                <h2>Как проходит работа</h2>
+                <div class="steps-grid">
+                    <div class="step-card">
+                        <span class="step-num">01</span>
+                        <h3>Встреча или созвон</h3>
+                        <p>Знакомимся, обсуждаем ваш объект, задачи и ориентировочные сроки.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">02</span>
+                        <h3>Выявление пожеланий</h3>
+                        <p>Разбираем ваш образ жизни, вкусы и предпочтения, чтобы интерьер отражал именно вас.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">03</span>
+                        <h3>Подготовка к старту</h3>
+                        <p>Проводим обмеры помещения, фиксируем техническое задание и формат работы.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">04</span>
+                        <h3>Разработка проекта</h3>
+                        <p>Создаём планировку, концепцию и чертежи, поэтапно согласовывая с вами каждый шаг.</p>
+                    </div>
+                    <div class="step-card">
+                        <span class="step-num">05</span>
+                        <h3>Передача и реализация</h3>
+                        <p>Вы получаете готовый комплект документов для строителей, а при авторском надзоре я сопровождаю ремонт до результата.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 6. ПОДВАЛ САЙТА -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Исламова Алсу Design · Дизайн интерьера</p>
+            <p>г. Казань, Республика Татарстан · Работаю по всей России</p>
+        </div>
+    </footer>
+
+    <!-- Подключаем наши скрипты строго в таком порядке: сначала данные, потом логика -->
+    <script src="services.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
